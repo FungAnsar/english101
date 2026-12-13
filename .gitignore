@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!README.*.md
+!CHANGELOG.md
+!LICENSE
+!SECURITY.md
+!assets/
+!assets/**
+!.github/
+!.github/**

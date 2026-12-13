@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: English101 website
+    url: https://english101.club/
+    about: Visit the official English101 website.
+  - name: Product discussions
+    url: https://github.com/FungAnsar/english101/discussions
+    about: Ask general questions or discuss English101.

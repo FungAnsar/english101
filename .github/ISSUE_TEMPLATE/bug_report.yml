@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a reproducible problem in English101.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve English101. Do not include credentials, purchase receipts, personal information, private listening files, or copyrighted content.
+  - type: input
+    id: app-version
+    attributes:
+      label: English101 version
+      placeholder: "1.0.1 (11)"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Device and OS
+      placeholder: "iPhone 16 Pro, iOS 26.2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the shortest reliable sequence.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add sanitized screenshots or other non-sensitive context if useful.
+    validations:
+      required: false
